@@ -1,4 +1,4 @@
-Поддержка сборки, инстркции и её обсуждение:
+Поддержка сборки, инструкции и её обсуждение:
 - Discord сборки: https://discord.gg/tFDqUHZBtz
 - Telegram сборки: https://t.me/elizium_soul
 
