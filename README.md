@@ -2,4 +2,5 @@ Soulscraft - Хардкорная техно-мейджик сборка с бо
 
 Поддержка сборки, инструкции и её обсуждение:
 - Discord сборки: https://discord.gg/tFDqUHZBtz
-- Telegram сборки: https://t.me/elizium_soul
+- Чат Telegram: https://t.me/elizium_soul
+- Чат ВКонтакте: https://vk.me/join/Fviz2PWJw8DXSnBWBBjhMed2labEGgzBmko=
